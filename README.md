@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/0912-sort-an-array) |
 | [0944-delete-columns-to-make-sorted](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/0944-delete-columns-to-make-sorted) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/1018-binary-prefix-divisible-by-5) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1437-check-if-all-1s-are-at-least-length-k-places-away](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/1437-check-if-all-1s-are-at-least-length-k-places-away) |
 | [1539-kth-missing-positive-number](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/1539-kth-missing-positive-number) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/0412-fizz-buzz) |
 | [0445-add-two-numbers-ii](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/0445-add-two-numbers-ii) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/1015-smallest-integer-divisible-by-k) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/1513-number-of-substrings-with-only-1s) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
