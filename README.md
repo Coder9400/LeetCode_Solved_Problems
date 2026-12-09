@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1437-check-if-all-1s-are-at-least-length-k-places-away](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/1437-check-if-all-1s-are-at-least-length-k-places-away) |
 | [1539-kth-missing-positive-number](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/1539-kth-missing-positive-number) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/1578-minimum-time-to-make-rope-colorful) |
+| [1672-richest-customer-wealth](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/1672-richest-customer-wealth) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/2154-keep-multiplying-found-values-by-two) |
@@ -320,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/0054-spiral-matrix) |
+| [1672-richest-customer-wealth](https://github.com/Coder9400/LeetCode_Solved_Problems/tree/master/1672-richest-customer-wealth) |
 ## Merge Sort
 |  |
 | ------- |
