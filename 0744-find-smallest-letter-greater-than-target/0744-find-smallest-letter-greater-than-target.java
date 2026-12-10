@@ -11,7 +11,10 @@ class Solution {
             else
                 s = mid + 1;
         }
-        return letters[s % letters.length];
+        if(s==letters.length){
+            return letters[0];
+        }
+        return letters[s];
     }
 
     public char nextGreatestLetter(char[] letters, char target) {
