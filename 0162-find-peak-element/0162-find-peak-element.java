@@ -11,9 +11,6 @@ class Solution {
                 end = mid;
             else
                 start = mid + 1;
-            // if (arr[mid] > arr[element]) {
-            //     element = mid;
-            // }
         }
         return end;
     }
