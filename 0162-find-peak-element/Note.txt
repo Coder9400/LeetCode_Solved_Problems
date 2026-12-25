@@ -1,0 +1,2 @@
+The question no 162 is similar to the the question no 852.
+but i have done some changes in the code of 852 beacuse of the Error : ArrayIndexOutOfBoundsException
